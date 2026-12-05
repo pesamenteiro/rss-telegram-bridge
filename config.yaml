@@ -7,12 +7,12 @@ feeds:
     url: "https://letterboxd.com/PESAMENTEIR0/rss"
     enabled: true
   
-  - name: "Bloomberg Politics"
-    url: "https://feeds.bloomberg.com/politics/news.rss"
+  - name: "backloggd"
+    url: "https://backloggd.com/u/Pesamenteiro/reviews/rss/"
     enabled: true
   
-  - name: "Bloomberg Technology"
-    url: "https://feeds.bloomberg.com/technology/news.rss"
+  - name: "goodreads"
+    url: "https://www.goodreads.com/user/updates_rss/179584419?key=OXit66OGrA9uVy7adwVgvWft0T_UD5PuLB8yGX8Or6YAeqJb"
     enabled: true
   
   - name: "Bloomberg Wealth"
