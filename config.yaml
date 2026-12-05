@@ -3,8 +3,8 @@
 
 feeds:
   # Bloomberg feeds
-  - name: "Bloomberg Markets"
-    url: "https://feeds.bloomberg.com/markets/news.rss"
+  - name: "letterboxd"
+    url: "https://letterboxd.com/PESAMENTEIR0/rss"
     enabled: true
   
   - name: "Bloomberg Politics"
